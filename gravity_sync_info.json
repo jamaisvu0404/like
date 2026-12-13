@@ -1,20 +1,23 @@
 {
-  "last_sync_time": "2026-12-12 12:07",
-  "previous_sync_time": "2026-12-11 11:55",
-  "total_records": 1965,
-  "new_records_count": 6,
+  "last_sync_time": "2026-12-13 09:54",
+  "previous_sync_time": "2026-12-12 12:07",
+  "total_records": 1966,
+  "new_records_count": 1,
   "author_counts": {
-    "Merry☆An": 762,
+    "Merry☆An": 763,
     "あかり": 174,
     "831生活": 340,
     "もぐらクレーン": 689
   },
   "author_new_counts": {
-    "Merry☆An": 3,
-    "あかり": 2,
-    "831生活": 1
+    "Merry☆An": 1
   },
   "history": [
+    {
+      "timestamp": "2026-12-13 09:54",
+      "total": 1966,
+      "new_added": 1
+    },
     {
       "timestamp": "2026-12-12 12:07",
       "total": 1965,
@@ -159,11 +162,6 @@
       "timestamp": "2026-11-04 02:55",
       "total": 1794,
       "new_added": 1
-    },
-    {
-      "timestamp": "2026-11-02 02:06",
-      "total": 1793,
-      "new_added": 3
     }
   ]
 }
